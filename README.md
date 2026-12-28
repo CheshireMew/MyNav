@@ -1,5 +1,7 @@
 # MyNav - 简约高效的私人导航站
 
+**中文** · [한국어](README.ko.md)
+
 <p align="center">
   <img src="image.png" alt="MyNav首页" width="600">
 </p>
